@@ -1,0 +1,1 @@
+declare namespace Cloudflare { interface Env { DB: D1Database; BUCKET: R2Bucket; APP_MODE?: string; XAI_API_KEY?: string; GEMINI_API_KEY?: string; AI_MODEL?: string; WEBHOOK_SECRET?: string; WEBHOOK_TENANT?: string; } }

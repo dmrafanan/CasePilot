@@ -1,0 +1,48 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1794507861477,
+      "tag": "0000_empty_revanche",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1794701187183,
+      "tag": "0001_worried_tyrannus",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1794702848067,
+      "tag": "0002_sharp_micromax",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1794742017713,
+      "tag": "0003_amazing_ma_gnuci",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1794821237552,
+      "tag": "0004_puzzling_imperial_guard",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "6",
+      "when": 1795443586525,
+      "tag": "0005_romantic_jane_foster",
+      "breakpoints": true
+    }
+  ]
+}

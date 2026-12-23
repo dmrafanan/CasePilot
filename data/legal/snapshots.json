@@ -1,0 +1,440 @@
+{
+  "records": [
+    {
+      "id": "la-cc6",
+      "url": "https://legis.la.gov/legis/Law.aspx?d=110792",
+      "title": "La. Civ. Code art. 6 — Retroactivity of laws",
+      "type": "statute",
+      "jurisdiction": "louisiana",
+      "court": null,
+      "capturedOn": "2026-11-13",
+      "captureMethod": "official-source-text-via-web",
+      "coverage": "selected official-source text, not comprehensive coverage",
+      "treatmentStatus": "not_checked",
+      "pages": [
+        {
+          "page": null,
+          "locator": "La. Civ. Code art. 6",
+          "opinionPart": "statutory text",
+          "text": "Art. 6.  Retroactivity of laws\nIn the absence of contrary legislative expression, substantive laws apply prospectively only.  Procedural and interpretative laws apply both prospectively and retroactively, unless there is a legislative expression to the contrary.\n\nActs 1987, No. 124, §1, eff. Jan. 1, 1988."
+        }
+      ]
+    },
+    {
+      "id": "la-cc2315",
+      "url": "https://legis.la.gov/legis/Law.aspx?d=109369",
+      "title": "La. Civ. Code art. 2315 — Liability for acts causing damages",
+      "type": "statute",
+      "jurisdiction": "louisiana",
+      "court": null,
+      "capturedOn": "2026-11-13",
+      "captureMethod": "official-source-text-via-web",
+      "coverage": "selected official-source text, not comprehensive coverage",
+      "treatmentStatus": "not_checked",
+      "pages": [
+        {
+          "page": null,
+          "locator": "La. Civ. Code art. 2315",
+          "opinionPart": "statutory text",
+          "text": "Art. 2315.  Liability for acts causing damages\nA.  Every act whatever of man that causes damage to another obliges him by whose fault it happened to repair it.\nB.  Damages may include loss of consortium, service, and society, and shall be recoverable by the same respective categories of persons who would have had a cause of action for wrongful death of an injured person. Damages do not include costs for future medical treatment, services, surveillance, or procedures of any kind unless such treatment, services, surveillance, or procedures are directly related to a manifest physical or mental injury or disease.\n Damages shall include any sales taxes paid by the owner on the repair or replacement of the property damaged.\nAmended by Acts 1884, No. 71; Acts 1908, No. 120, §1; Acts 1918, No. 159, §1; Acts 1932, No. 159, §1; Acts 1948, No. 333, §1; Acts 1960, No. 30, §1; Acts 1982, No. 202, §1; Acts 1984, No. 397, §1; Acts 1986, No. 211, §1; Acts 1999, No. 989, §1, eff. July 9, 1999; Acts 2001, No. 478, §1."
+        }
+      ]
+    },
+    {
+      "id": "la-cc2316",
+      "url": "https://legis.la.gov/legis/Law.aspx?d=109377",
+      "title": "La. Civ. Code art. 2316 — Negligence, imprudence or want of skill",
+      "type": "statute",
+      "jurisdiction": "louisiana",
+      "court": null,
+      "capturedOn": "2026-11-13",
+      "captureMethod": "official-source-text-via-web",
+      "coverage": "selected official-source text, not comprehensive coverage",
+      "treatmentStatus": "not_checked",
+      "pages": [
+        {
+          "page": null,
+          "locator": "La. Civ. Code art. 2316",
+          "opinionPart": "statutory text",
+          "text": "Art. 2316.  Negligence, imprudence or want of skill.\n\nEvery person is responsible for the damage he occasions not merely by his act, but by his negligence, his imprudence, or his want of skill."
+        }
+      ]
+    },
+    {
+      "id": "la-cc2320",
+      "url": "https://legis.la.gov/legis/Law.aspx?d=109383",
+      "title": "La. Civ. Code art. 2320 — Acts of servants, students or apprentices",
+      "type": "statute",
+      "jurisdiction": "louisiana",
+      "court": null,
+      "capturedOn": "2026-11-13",
+      "captureMethod": "official-source-text-via-web",
+      "coverage": "selected official-source text, not comprehensive coverage",
+      "treatmentStatus": "not_checked",
+      "pages": [
+        {
+          "page": null,
+          "locator": "La. Civ. Code art. 2320",
+          "opinionPart": "statutory text",
+          "text": "Art. 2320.  Acts of servants, students or apprentices\nMasters and employers are answerable for the damage occasioned by their servants and overseers, in the exercise of the functions in which they are employed.\n\nTeachers and artisans are answerable for the damage caused by their scholars or apprentices, while under their superintendence.\n\nIn the above cases, responsibility only attaches, when the masters or employers, teachers and artisans, might have prevented the act which caused the damage, and have not done it.\nThe master is answerable for the offenses and quasi-offenses committed by his servants, according to the rules which are explained under the title:  Of quasi-contracts, and of offenses and quasi-offenses."
+        }
+      ]
+    },
+    {
+      "id": "la-cc2323",
+      "url": "https://legis.la.gov/legis/Law.aspx?d=109387",
+      "title": "La. Civ. Code art. 2323 — Comparative fault (2026 text)",
+      "type": "statute",
+      "effectiveFrom": "2026-01-01",
+      "dateBasis": "Acts 2025, No. 15, §2",
+      "jurisdiction": "louisiana",
+      "court": null,
+      "capturedOn": "2026-11-13",
+      "captureMethod": "official-source-text-via-web",
+      "coverage": "selected official-source text, not comprehensive coverage",
+      "treatmentStatus": "not_checked",
+      "pages": [
+        {
+          "page": null,
+          "locator": "La. Civ. Code art. 2323",
+          "opinionPart": "statutory text",
+          "text": "Art. 2323. Comparative fault\n            A.(1) In any action for damages where a person suffers injury, death, or loss, the degree or percentage of fault attributable to all persons causing or contributing to the injury, death, or loss shall be determined, regardless of whether the person is a party to the action or a nonparty, and regardless of the person's insolvency, ability to pay, immunity by statute, including but not limited to the provisions of R.S.\n23:1032, or that the other person's identity is not known or reasonably ascertainable.\n            (2) If a person suffers injury, death, or loss partly as the result of his own negligence and partly as a result of the fault of another person or persons, then the following shall apply:\n\n            (a) If the degree or percentage of negligence attributable to the person suffering injury, death, or loss is equal to or greater than fifty-one percent, then the person suffering injury, death, or loss shall not be entitled to recover damages.\n            (b) If the degree or percentage of negligence attributable to the person suffering injury, death, or loss is less than fifty-one percent, then the amount of damages recoverable shall be reduced in proportion to the degree or percentage of negligence attributable to the person suffering the injury, death, or loss.\n            B. The provisions of Paragraph A shall apply to any claim for recovery of damages for injury, death, or loss asserted under any law or legal doctrine or theory of liability, regardless of the basis of liability.\n\n            C. Notwithstanding the provisions of Paragraphs A and B, if a person suffers injury, death, or loss as a result partly of his own negligence and partly as a result of the fault of an intentional tortfeasor, his claim for recovery of damages shall not be reduced.\n            D. In cases where the issue of comparative fault is submitted to the jury, the jury shall be instructed on the effect of this Article.\n\n            Amended by Acts 1979, No. 431, §1; Acts 1996, 1st Ex. Sess., No. 3, §1, eff. April 16, 1996; Acts 2025, No. 15, §1, eff. Jan. 1, 2026."
+        }
+      ]
+    },
+    {
+      "id": "la-cc3493-1",
+      "url": "https://legis.la.gov/legis/Law.aspx?d=1386443",
+      "title": "La. Civ. Code art. 3493.1 — Delictual actions",
+      "type": "statute",
+      "effectiveFrom": "2024-07-01",
+      "dateBasis": "Source effective-date note; applicability and transitional exceptions require attorney review",
+      "jurisdiction": "louisiana",
+      "court": null,
+      "capturedOn": "2026-11-13",
+      "captureMethod": "official-source-text-via-web",
+      "coverage": "selected official-source text, not comprehensive coverage",
+      "treatmentStatus": "not_checked",
+      "pages": [
+        {
+          "page": null,
+          "locator": "La. Civ. Code art. 3493.1",
+          "opinionPart": "statutory text",
+          "text": "Art. 3493.1. Delictual actions\n            Delictual actions are subject to a liberative prescription of two years. This prescription commences to run from the day that injury or damage is sustained. It does not run against minors or interdicts in actions involving permanent disability and brought pursuant to the Louisiana Products Liability Act or state law governing product liability actions in effect at the time of the injury or damage.\n\n            Acts 2024, No. 423, §1, eff. July 1, 2024."
+        }
+      ]
+    },
+    {
+      "id": "la-rs32-194",
+      "url": "https://legis.la.gov/legis/Law.aspx?d=88178",
+      "title": "La. R.S. 32:194 — Traffic laws apply to persons riding bicycles",
+      "type": "statute",
+      "jurisdiction": "louisiana",
+      "court": null,
+      "capturedOn": "2026-12-10",
+      "captureMethod": "official-source-text-via-web",
+      "coverage": "selected official-source text, not comprehensive coverage",
+      "treatmentStatus": "not_checked",
+      "pages": [
+        {
+          "page": null,
+          "locator": "La. R.S. 32:194",
+          "opinionPart": "statutory text",
+          "text": "§194. Traffic laws apply to persons riding bicycles\nEvery person riding a bicycle upon a highway of this state shall be granted all of the rights and shall be subject to all the duties applicable to the driver of a vehicle by this Chapter, except as to special regulations in this Part, including special regulations applying to peace officers utilizing bicycles in furtherance of their official duties, and except as to those provisions of this Chapter which by their very nature can have no application.\n\nActs 1962, No. 310, §1; Acts 2011, No. 98, §1."
+        }
+      ]
+    },
+    {
+      "id": "la-rs32-212",
+      "url": "https://legis.la.gov/legis/Law.aspx?d=108460",
+      "title": "La. R.S. 32:212 — Pedestrians right-of-way in crosswalks",
+      "type": "statute",
+      "jurisdiction": "louisiana",
+      "court": null,
+      "capturedOn": "2026-11-13",
+      "captureMethod": "official-source-text-via-web",
+      "coverage": "selected official-source text, not comprehensive coverage",
+      "treatmentStatus": "not_checked",
+      "pages": [
+        {
+          "page": null,
+          "locator": "La. R.S. 32:212",
+          "opinionPart": "statutory text",
+          "text": "§212.  Pedestrians right-of-way in crosswalks\nA.  When traffic-control signals are not in place or not in operation, the driver of a vehicle shall stop and yield the right-of-way, to a pedestrian crossing the roadway within a crosswalk when the pedestrian is upon the roadway upon which the vehicle is traveling or the roadway onto which the vehicle is turning.\n\nB.  No pedestrian shall suddenly leave a curb or other place of safety and walk or run into the path of a vehicle which is so close that it is impossible for the driver to yield.\nC.  Whenever any vehicle is stopped at a marked crosswalk or at any unmarked crosswalk at an intersection to permit a pedestrian to cross the roadway, the driver of any other vehicle approaching from the rear shall not overtake and pass such stopped vehicle.\n\nD.  Subsection A of this Section shall not apply where the pedestrian is crossing a roadway at a point where a pedestrian tunnel or overhead pedestrian crossing has been provided.\n\nActs 1962, No. 310, §1; Acts 2011, No. 244, §1."
+        }
+      ]
+    },
+    {
+      "id": "la-rs32-213",
+      "url": "https://legis.la.gov/legis/Law.aspx?d=88188",
+      "title": "La. R.S. 32:213 — Crossing at other than crosswalks",
+      "type": "statute",
+      "effectiveFrom": "2012-07-01",
+      "dateBasis": "Acts 2012, No. 811, §9 effective-date note; applicability not independently verified",
+      "jurisdiction": "louisiana",
+      "court": null,
+      "capturedOn": "2026-11-13",
+      "captureMethod": "official-source-text-via-web",
+      "coverage": "selected official-source text, not comprehensive coverage",
+      "treatmentStatus": "not_checked",
+      "pages": [
+        {
+          "page": null,
+          "locator": "La. R.S. 32:213",
+          "opinionPart": "statutory text",
+          "text": "§213.  Crossing at other than crosswalks\nA.  Every pedestrian crossing a roadway at any point other than within a marked crosswalk or within an unmarked crosswalk at an intersection shall yield the right-of-way to all vehicles upon the roadway.\n\nB.  Between adjacent intersections at which traffic-control signals are in operation pedestrians shall not cross at any place except in a marked crosswalk.\n\nActs 1962, No. 310, §1; Acts 2012, No. 811, §9, eff. July 1, 2012."
+        }
+      ]
+    },
+    {
+      "id": "la-rs32-214",
+      "url": "https://legis.la.gov/legis/Law.aspx?d=88189",
+      "title": "La. R.S. 32:214 — Drivers to exercise due care",
+      "type": "statute",
+      "jurisdiction": "louisiana",
+      "court": null,
+      "capturedOn": "2026-11-13",
+      "captureMethod": "official-source-text-via-web",
+      "coverage": "selected official-source text, not comprehensive coverage",
+      "treatmentStatus": "not_checked",
+      "pages": [
+        {
+          "page": null,
+          "locator": "La. R.S. 32:214",
+          "opinionPart": "statutory text",
+          "text": "§214.  Drivers to exercise due care\nNotwithstanding the foregoing provisions of this Part, every driver of a vehicle shall exercise due care to avoid colliding with any pedestrian upon any roadway and shall give warning by sounding the horn when necessary and shall exercise proper precaution upon observing any child or any confused or incapacitated person upon a highway.\n\nActs 1962, No. 310, §1."
+        }
+      ]
+    },
+    {
+      "id": "la-boykin-1998",
+      "url": "https://www.lasc.org/opinions/96c1932.opn.pdf",
+      "title": "Boykin v. Louisiana Transit Co., Inc., 707 So. 2d 1225 (La. 1998)",
+      "type": "case",
+      "jurisdiction": "louisiana",
+      "court": "Louisiana Supreme Court",
+      "decisionDate": "1998-03-04",
+      "pages": [
+        {
+          "page": 7,
+          "locator": "PDF p. 7 (indexed excerpt)",
+          "opinionPart": "majority",
+          "text": "6\nsignal was to prevent right angle collisions by highway vehicles\nwith vehicles turning into or coming out of Howard. While the\nsignal reduced that risk, the stopping of highway motorists\nincreased the risk of collisions with stopped vehicles. The 1982\nchange that lessened the number of required stops logically\nlessened the risk of collisions with stopped vehicles.\n The light was green on Howard for five to fifteen seconds,\n7\ndepending on the number of vehicles on Howard; the green terminated\n0.9 seconds after the vehicle crossed the actuator loop imbedded in\nthe road surface; the light was amber for four seconds; and the\nlight was red in all directions for one second. The all-way red\nwas designed to protect against the risk of motorists who\nunsuccessfully try to \"make\" the amber signal.\n7\nThe traffic signal, which was first installed at the intersection in 1969, initially\noperated on an eighty-second cycle, with sixteen seconds for vehicular traffic on\nHoward to proceed (12.8 seconds of green and 3.2 seconds of amber) while the light\nwas red for highway traffic. Subsequent developments led to a change in the timing\ncycle. First, legislation adopted in 1982 permitted a right turn on red, and a large\npercentage of Howard traffic no longer needed a green signal to turn right from the\nright lane. Additionally, the DOTD received frequent complaints about highway\nmotorists' having to stop for a red signal at the intersection when there was no crossing\ntraffic from Howard. Based on these factors, the DOTD determined that an actuated\nsignal would eliminate unnecessary stops for the 24,000 vehicles on the highway at that\nintersection daily and accordingly would reduce the risks of collisions with\nunnecessarily stopped vehicles.6\nWith the actuated signal, the light remained green for highway traffic as long as\nthere were no vehicles on Howard. When a vehicle approached on Howard to cross\nthe intersection (not to turn right from the right turn lane), the light turned red (if the\nminimum time for the green signal for highway traffic had elapsed) for highway traffic\nfor a period varying between 10.9 and 20 seconds. Thus the new timing cycle changed 7\nthe time for pedestrian crossings protected by a red highway signal from sixteen"
+        },
+        {
+          "page": 8,
+          "locator": "PDF p. 8 (indexed excerpt)",
+          "opinionPart": "majority",
+          "text": "8\npassed this intersection, and there were no reported pedestrian\naccidents.\n While plaintiff sought recovery under theories of both\n9\nnegligence and strict liability, only negligence is truly\nimplicated. The principal difference between negligence and strict\nliability is the absence of any scienter requirement in most strict\nliability cases, but La. Rev. Stat. 9:2800 reimposes that\nrequirement in actions against the state. Moreover, as to any\nunreasonable risk of harm created by the DOTD in fixing the timing\nof the traffic light cycle, the DOTD clearly had knowledge of the\ntiming cycle that it designed.\n8\nThe DOTD did not install a push-button for crossing pedestrians to push to\nactivate the side street green light because studies revealed no significant pedestrian\nactivity at that intersection and no previous pedestrian accidents. The purpose of the 8\nDOTD's reducing the time of the red signal for highway traffic was to reduce the\nsignificant risk of collisions by highway motorists with stopped vehicles by reducing\nthe number of stops of highway traffic. The DOTD did not consider the reduced time\nfor pedestrian crossing protected by a red highway signal to present an unreasonable\nrisk of harm for pedestrians, since some pedestrians crossed at intersections without\ntraffic lights all along the highway in that area, and there had never been a pedestrian\naccident or a complaint about difficulty for pedestrians to cross at this particular\nintersection.\nDuty-Risk Analysis\nThis negligence case is properly examined under the duty-risk analysis. The\n9\ndetermination of liability in a negligence case usually requires proof of five separate\nelements: (1) proof that the defendant had a duty to conform his conduct to a specific\nstandard (the duty element); (2) proof that the defendant's conduct failed to conform to\nthe appropriate standard (the breach element); (3) proof that the defendant's\nsubstandard conduct was a cause-in-fact of the plaintiff's injuries (the cause-in-fact"
+        },
+        {
+          "page": 9,
+          "locator": "PDF p. 9 (indexed excerpt)",
+          "opinionPart": "majority",
+          "text": "10\nnevertheless would have occurred in the absence of one of the\ncauses, the proper inquiry is whether the conduct under\nconsideration was a substantial factor in bringing about the\naccident.\n9\nplaintiff's injuries (the scope of liability or scope of protection element); and (5) proof\nof actual damages (the damages element). David W. Robertson et al., Cases and\nMaterials on Torts 83-84 (1989); Fowler v. Roberts, 556 So. 2d 1 (La. 1989)(on\noriginal hearing).\nMany cases presenting a duty-risk analysis do not adequately distinguish the duty\nelement and the breach of duty element. In a proper duty-risk analysis, it is helpful to\nidentify (1) the duty imposed upon the defendant by statute or rule of law and (2) the\nconduct by defendant that allegedly constituted a breach of that duty.\nIn the present case, the duty of the DOTD was to design and provide a signal\u0002controlled intersection that did not present an unreasonable risk of harm to motorists\nand pedestrians. The conduct by DOTD that allegedly constituted a breach of that duty\nwas the failure to set the timing cycle of the signal so as to provide an adequate period\nof time for a pedestrian to cross the entire highway while the signal was red for\nhighway vehicles.\n(1) Cause-in-Fact\nGenerally, the outset determination in the duty-risk analysis is cause-in-fact.\nPierre v. Allstate Ins. Co., 257 La. 471, 242 So. 2d 821 (1970). Cause-in-fact usually\nis a \"but for\" inquiry which tests whether the accident would or would not have\nhappened but for the defendant's substandard conduct.10\nIn the present case, the cause-in-fact inquiry, which focuses on the conduct of\nthe defendant alleged to constitute a breach of duty, is whether the accident would not"
+        },
+        {
+          "page": 10,
+          "locator": "PDF p. 10 (indexed excerpt)",
+          "opinionPart": "majority",
+          "text": "highway traffic. Stated otherwise, the question is whether the accident would have\nbeen prevented if the DOTD had allowed additional time in the cycle for the red signal\nfor highway traffic.\nCounsel for plaintiff asserts that she knew the time for a complete crossing was\nshort and that the insufficient red signal for highway traffic and the absence of a refuge\nisland forced her to rush her crossing without sufficient time to insure that westbound\ntraffic would obey the red signal. Counsel argues that plaintiff, but for the DOTD's\nallowing insufficient time for the highway red signal, would have had adequate time to\ninsure that westbound vehicles would stop for the red signal if she had not been rushed\nto complete the crossing before the light turned green for highway traffic. Counsel\naccordingly argues that the DOTD's negligent conduct in setting the timing of the traffic\nsignal was a cause-in-fact of the accident.\nOn the other hand, plaintiff did not mention in depositions that she believed the\nlight cycle at the intersection was too short or forced her to rush across the highway,\nor that she had been required in her frequent crossings at that intersection to disregard\nwestbound traffic in any manner because of her hurry to complete the crossing of the\neastbound lanes.\nThe trial judge's finding regarding cause-in-fact is a factual finding which is\nentitled to great deference. Arguably there was insufficient evidence of any belief by\nplaintiff of a \"too short\" cycle attributable to the DOTD that undermined her ability to\npay proper attention to westbound vehicles that might disregard the red light.\nNevertheless, because we reverse the judgment on the breach of duty inquiry, we\npretermit determination of the correctness of the trial court's ruling on this arguably"
+        }
+      ],
+      "topics": [
+        "pedestrian",
+        "traffic signals",
+        "duty risk",
+        "negligence"
+      ],
+      "notes": "Historic decision; legislative changes and later treatment must be checked. Only majority-opinion excerpts are indexed.",
+      "capturedOn": "2026-11-13",
+      "captureMethod": "official-source-text-via-web",
+      "coverage": "selected official-source text, not comprehensive coverage",
+      "treatmentStatus": "not_checked"
+    },
+    {
+      "id": "la-farrell-2023",
+      "url": "https://www.lasc.org/opinions/2023/22-0849.CC.OPN.pdf",
+      "title": "Farrell v. Circle K Stores, Inc., 2022-CC-00849 (La. Mar. 17, 2023)",
+      "type": "case",
+      "jurisdiction": "louisiana",
+      "court": "Louisiana Supreme Court",
+      "decisionDate": "2023-03-17",
+      "pages": [
+        {
+          "page": 5,
+          "locator": "PDF p. 5 (indexed excerpt)",
+          "opinionPart": "majority",
+          "text": "pool of water at the edge of the parking lot. Defendants assert the trial court’s\nanalysis is flawed because it ignores the fact that the pool of water was itself an open\nand obvious hazard. They contend that Mrs. Farrell had a duty to consider the strong\npossibility of algae being present in a stagnant pool of water on a hot summer day in\nLouisiana. It is their contention that the trial court erred in focusing on what Mrs.\nFarrell said she saw and did not see, rather than whether the condition was open and\nobvious to all and, thus, would not be dangerous to pedestrians exercising ordinary\ncare and prudence.\nBy contrast, Plaintiffs argue that a pool of water is not itself a dangerous\ncondition; however, algae, mold, and slime constitute hidden dangers. They assert\nthat a reasonable person, who had never been to the Circle K store before, would not\nknow that the water had pooled for 12 days and contained algae. Plaintiffs contend\nthat a reasonable person would not presume that a pool of water hides a layer of\nalgae. Thus, contrary to Defendants’ contention, Plaintiffs conclude that the defect\nwas not open and obvious and that the trial court did not err in denying Defendants’\nmotion for summary judgment.\nPlaintiffs assert liability predicated on La.Civ. Code arts. 2315, 2316, 2317,\nand 2317.1. Louisiana Civil Code Article 2315(A) provides: “Every act whatever\nof man that causes damage to another obliges him by whose fault it happened to\nrepair it.” Louisiana Civil Code Article 2316 states: “Every person is responsible\nfor the damage he occasions not merely by his act, but by his negligence, his\nimprudence, or his want of skill.” Louisiana Civil Code Article 2317 states: “We\nare responsible, not only for the damage occasioned by our own act, but for that\nwhich is caused by . . . things we have in our custody.” Finally, Louisiana Civil\nCode Article 2317.1 provides, in part:\nThe owner or custodian of a thing is answerable for damage occasioned\nby its ruin, vice, or defect, only upon a showing that he knew or, in the"
+        },
+        {
+          "page": 6,
+          "locator": "PDF p. 6 (indexed excerpt)",
+          "opinionPart": "majority",
+          "text": "defect which caused the damage, that the damage could have been\nprevented by the exercise of reasonable care, and that he failed to\nexercise such reasonable care. Nothing in this Article shall preclude\nthe court from the application of the doctrine of res ipsa loquitur in an\nappropriate case.\nWhether a claim arises in negligence under La.Civ.Code art. 2315 or in\npremises liability under La.Civ.Code art. 2317.1, the traditional duty/risk analysis is\nthe same. And now, with La.Civ.Code art. 2317.1’s requirement of actual or\nconstructive knowledge of a defect, the result under either should be the same. In\nany event, a claim under La.Civ.Code art. 2315 typically focuses on whether the\ndefendant’s conduct of allowing an unreasonably dangerous condition to exist on its\npremises is negligent, while a La.Civ.Code art. 2317.1 claim focuses on whether the\nthing itself is defective; i.e., unreasonably dangerous. But, when the legislature\neliminated strict liability for defective things in one’s custody by adding\nLa.Civ.Code art. 2317.1, a negligence standard replaced it. The requirements of\nactual or constructive knowledge of the defect and proof that the defendant could\nhave prevented damage from the defect by exercising reasonable care evidences this\nshift. We will utilize a duty/risk analysisto determine whether liability exists. Malta\nv. Herbert S. Hiller Corp, 21-209, p. 11 (La. 10/10/21) 333 So.3d 384, 395\n(citing Posecai v. Wal-Mart Stores, Inc., 99-1222, p. 4 (La. 11/30/99), 752 So.2d\n762, 765).\nUnder the duty/risk analysis, the plaintiff must prove five separate elements:\n(1) the defendant had a duty to conform his conduct to a specific standard (the duty\nelement); (2) the defendant’s conduct failed to conform to the appropriate standard\n(the breach element); (3) the defendant’s substandard conduct was a cause-in-fact of\nthe plaintiff’s injuries (the cause-in-fact element); (4) the defendant’s substandard\nconduct was a legal cause of the plaintiff’s injuries (the scope of duty element); and,\n(5) proof of actual damages (the damages element). Id. (citing Boykin v. Louisiana"
+        },
+        {
+          "page": 7,
+          "locator": "PDF p. 7 (indexed excerpt)",
+          "opinionPart": "majority",
+          "text": "plaintiff fails to prove any one element by a preponderance of the evidence, the\ndefendant is not liable. Id. (citing Mathieu v. Imperial Toy Corp., 94-952, p. 4 (La.\n11/30/94), 646 So.2d 318, 322).\nAt trial, Plaintiffs would bear the burden of proving the elements of their\nclaims against Defendants. Thus, for Defendants to prevail on summary judgment,\nthey were required to show an absence of factual support for any of the elements of\nPlaintiffs’ cause of action.\nDUTY/RISK ANALYSIS\nTHE DUTY ELEMENT\nThe existence of a duty is a question of law. Id. (citing Posecai, 752 So.2d at\n766). The inquiry is whether the plaintiff has any law (statutory, jurisprudential, or\narising from general principles of fault) to support the claim that the defendant owed\nhim a duty. Id. (citing Faucheaux v. Terrebonne Consol. Gov’t, 615 So.2d 289, 292\n(La.1993)).\nIn this case, La.Civ. Code arts. 2315, 2316, 2317, and 2317.1, are the sources\nof the duty owed. The general rule is that the owner or custodian of property has\na duty to keep the premises in a reasonably safe condition. The owner or custodian\nmust discover any unreasonably dangerous condition on the premises, and either\ncorrect the condition or warn potential victims of its existence. Consequently, we\nfind Defendants owed such a duty to Plaintiffs.\nTHE BREACH OF DUTY ELEMENT\nWhether there was a breach of the duty owed is a question of fact or a mixed\nquestion of law and fact. Boykin, 707 So.2d at 1231. Louisiana courts apply the\nrisk/utility balancing test to make this determination. Bufkin, 171 So.3d at 856\n(citing Chambers v. Village of Moreauville, 11-898, p. 5 (La. 1/24/12), 85 So.3d 593,\n597-98). This Court has synthesized the risk/utility balancing test to a consideration"
+        },
+        {
+          "page": 8,
+          "locator": "PDF p. 8 (indexed excerpt)",
+          "opinionPart": "majority",
+          "text": "likelihood and magnitude of harm, including the obviousness and apparentness of\nthe condition; (3) the cost of preventing the harm; and, (4) the nature of the plaintiff’s\nactivities in terms of social utility or whether the activities were dangerous by\nnature. Id. (citing Broussard, 113 So.3d at 184; Dauzat v. Curnest Guillot Logging,\nInc., 08-528, p. 5 (La. 12/2/08), 995 So.2d 1184, 1186-87 (per curiam); Hutchinson\nv. Knights of Columbus, Council No. 5747, 03-1533, pp. 9-10 (La. 2/20/04), 866\nSo.2d 228, 235; Pitre v. Louisiana Tech Univ., 95-1466, pp. 11-15 (La. 5/10/96),\n673 So.2d 585, 591-93. We, therefore, consider these four factors herein.\nRisk Utility Balancing Test\nUtility of the complained of condition\nThe alleged defect was not intended nor present by design. If it was meant to\nbe there, it often will have social utility, and in the balancing test, weigh against a\nfinding that the premises was unsafe. Here, there is no evidence the pool of water\nwas intended, nor do we otherwise find any utility to its presence in the parking lot\nof a commercial store.\nLikelihood and magnitude of the harm, including the obviousness and apparentness\nof the condition\nThe likelihood of the harm factor asks the degree to which the condition will\nlikely cause harm. If it is likely to cause harm, that weighs in favor of finding it\nunreasonably dangerous. If it is unlikely to cause harm, that weighs in favor of it\nnot being unreasonably dangerous. The magnitude of the harm factor asks whether\nthe condition presents a risk of great or small injury and the likelihood of each. The\nlikelihood and magnitude of the harm, includes a consideration of the open and\nobviousness of the condition. Relative to the instant matter, undisputedly, there was\nwater flowing into part of the parking lot and standing water in the area where Mrs.\nFarrell fell. The pool of water was located at the edge of the parking lot, and it was"
+        },
+        {
+          "page": 9,
+          "locator": "PDF p. 9 (indexed excerpt)",
+          "opinionPart": "majority",
+          "text": "approximately a foot wide at its narrowest portion. According to Mrs. Farrell, it was\nalso dirty, “[b]rownish-gray” in color, and “the water was very noticeable because it\nwas flowing freely.” There was debris in the water. Ms. Hendrix, the manager of\nCircle K, testified it was approximately the size of a fuel truck.\nWe note that the size of the allegedly unreasonably dangerous condition is\nrelevant. The more obvious the risk, the less likely it is to cause injury because it\nwill be avoided. Thus, it is conceivable that an allegedly hazardous condition, as\nalleged in this case, located at the entrance to the store, may ultimately be determined\nto be unreasonably dangerous; whereas, the same condition, located in the corner of\na parking lot, may not be unreasonably dangerous because the likelihood and\nmagnitude of harm is vastly different. It is also relevant that the pool of water was\nnot located in a customarily traversed area, such as the entrance to the store, where\npatrons would likely encounter it or be forced to encounter it to go into the location.\nIt also was not located near the gas pumps, where, again, it would necessarily or\nlikely be encountered by customers.\nWe are cognizant that the analysis of whether a condition is open and obvious\nhas been applied differently and inconsistently in the jurisprudence. At this juncture,\nwe find it prudent to note that the phrase “open and obvious” is, frankly, a figment\nof judicial imagination. “The phrase ‘open and obvious’ is also notably absent from\nany of the premises liability statutes. These concepts—embodied in our risk-utility\nanalysis—are thus strictly jurisprudential doctrines[.]” Broussard, 113 So.3d at 189,\nn.8. Moreover, in some instances, whether a condition is open and obvious has been\nconsidered as part of the duty element of the duty/risk analysis. In others, it has\nbeen incorporated in the breach of the duty element of the duty/risk analysis. As\nhas been noted in the jurisprudence discussed below, when analyzing the existence\nof a duty by determining whether a condition is open and obvious and, thus, not an"
+        }
+      ],
+      "topics": [
+        "negligence",
+        "duty risk",
+        "premises liability",
+        "open and obvious",
+        "defense"
+      ],
+      "notes": "Premises-liability context. Do not treat premises facts as proof of a traffic claim. Concurrence and dissents are not indexed.",
+      "capturedOn": "2026-11-13",
+      "captureMethod": "official-source-text-via-web",
+      "coverage": "selected official-source text, not comprehensive coverage",
+      "treatmentStatus": "not_checked"
+    },
+    {
+      "id": "us-erie-1938",
+      "url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep304/usrep304064/usrep304064.pdf",
+      "title": "Erie Railroad Co. v. Tompkins, 304 U.S. 64 (1938)",
+      "type": "case",
+      "jurisdiction": "federal",
+      "court": "U.S. Supreme Court",
+      "decisionDate": "1938-04-25",
+      "pages": [
+        {
+          "page": 13,
+          "locator": "PDF p. 13 (indexed excerpt)",
+          "opinionPart": "majority",
+          "text": "Opinion of the Court. 304 U. S.\nbility depended upon the scope of a property right con\u0002ferred by the State;1\" and the right to exemplary or puni\u0002tive damages. 4 Furthermore, state decisions construing\nlocal deeds,1\n\" mineral conveyances,18 and even devises of\nreal estate\" were disregarded. 8\nIn part the discrimination resulted from the wide range\nof persons held entitled to avail themselves of the federal\nrule by resort to the diversity of citizenship jurisdiction.\nThrough this jurisdiction individual citizens willing to\nremove from their own State and become citizens of\nanother might avail themselves of the federal rule.' 9 And,\nwithout even change of residence, a corporate citizen of\n18 Chicago v. Robbins, 2 Black 418, 428. Compare Yates v. Mil\u0002waukee, 10 Wall. 497, 506-07; Yeates v. Illinois Cent. R. Co., 137\nFed. 943 (C. C. N. D. Ill.); Curtis v. Cleveland, C. C. & St. L. Ry.\nCo., 140 Fed. 777 (C. C.'E. D. Ill.). See also Hough v. Railway Co.,\n100 U. S. 213, 226; Baltimore & Ohio R. Co. v. Baugh, 149 U. S.\n368; Gardner v. Michigan Cent. R. Co., 150 U. S. 349, 358; Beutler\nv. Grand Trunk Junction Ry. Co., 224 U. S. 85; Baltimore & Ohio\nR. Co. v. Goodman, 275 U. S. 66; Pokora v. Wabash Ry. Co., 292\nU. S. 98; Cole v. Pennsylvania R. Co., 43 F. (2d) 953 (C. C. A. 2). 14 Lake Shore & M. S. Ry. Co. v. Prentice, 147 U. S. 101, 106;\nNorfolk & P. Traction Co. v. Miller, 174 Fed. 607 (C. C. A. 4);\nGreene v. Keithley, 86 F. (2d) 239 (C. C. A. 8).\n15 Foxcroft v. Mallet, 4 How. 353, 379; Midland Valley R. Co. v.\nSutter, 28 F. (2d) 163 (C. C. A. 8);'Midland Valley R. Co. v. Jarvis,\n29 F. (2d) 539 (C. C. A. 8).\n18 Kuhn v. Fairmont Coal Co., 215 U. S. 349; Mid-Continent Petro\u0002leum Corp. v. Sauder, 67 F. (2d) 9, 12 (C. C. A. 10), reversed on\nother grounds, 292 U. S. 272.\n1 7 Lane v. Vick, 3 How. 464, 476; Barber v. Pittsburgh, F. W. &\nC. R. Co., 166 U. S. 83, 99-100; Messinger v. Anderson, 171 Fed.\n785, 791-792 (C. C. A. 6), reversed on other grounds, 225 U. S. 436;\nKnox & Lewis v. Alwood, 228 Fed. 753 (S. D. Ga.).\n18 Compare, also, Williamson v. Berry, 8 How. 495; Watson v.\nTarpley, 18 How. 517; Gelpcke v. City of Dubuque, 1 Wall. 175. 29 See Cheever v. Wilson, 9 Wall. 108, 123; Robertson v. Carson."
+        },
+        {
+          "page": 14,
+          "locator": "PDF p. 14 (indexed excerpt)",
+          "opinionPart": "majority",
+          "text": "64 Opinion of the Court.\nthe State could avail itself of the federal rule by re-incor\u0002porating under the laws of another State, as was done in\nthe Taxicab case.\nThe injustice and confusion incident to the doctrine of\nSwift v. Tyson have been repeatedly urged as reasons for\nabolishing or limiting diversity of citizenship jurisdic\u0002tion. Other legislative relief has been proposed..' If\nonly a question of statutory construction were involved,\nwe should not be prepared to abandon a doctrine so widely\napplied throughout nearly a century. But the uncon\u000220 See, e. g., Hearings Before a Subcommittee of the Senate Com\u0002mittee on the Judiciaryon S. 937, S. 939, and S. 3243, 72d Cong., 1st\nSess. (1932) 6-8; Hearing Before the House Committee on the Judi\u0002ciary on H. R. 10594, H. R. 4526, and H. R. 11508, 72d Cong., 1st\nSess., ser. 12 (1932) 97-104; Sen. Rep. No. 530, 72d Cong., 1st Sess.\n(1932) 4-6; Collier, A Plea Against Jurisdiction Because of Diversity\n(1913) 76 Cent. L. J. 263, 264, 266; Frankfurter, supra note 6;\nBall, supra note 6; Warren, Corporations and Diversity of Citizen\u0002ship (1933) 19 Va. L. Rev. 661, 686..\n2 1\nThus, bills which would abrogate the doctrine of Swift v. Tyson\nhave been introduced. S. 4333, 70th Cong., 1st Sess.; S. 96, 71st\nCong., 1st Ses.; H. R. 8094, 72d Cong., 1st Bess. See also Mills,\nsupra note 4, at 68-69; Dobie, supra note 6, at 241; Frankfurter,\nsupra note 6, at 530; Campbell, supra note 6, at 811. State statutes\non conflicting questions of \"general law\" have also been suggested.\nSee Heiskell, supra note 4, at 760; Dawson, supra note 6; Dobie, supra\nnote 6, at 241. 2 2 The doctrine has not been without defenders. See Eliot, The\nCommon Law of the Federal Courts (1902) 36 Am. L. Rev. 498,\n523-25; A. B. Parker, The Common Law Jurisdiction of the United\nStates Courts (1907) 17 Yale L. J. 1; Schofield, Swift v. Tyson:\nUniformity of Judge-Made State Law in State and Federal Courts\n(1910) 4 Ill. L. Rev. 533; Brown, The Jurisdiction of the Federal\nCouits Based on Diversity of Citizenship (1929) 78 U. of Pa. L. Rev.\n179, 189-91; J. J. Parkcr, The Federal Jurisdiction and Recent At\u0002tacks Upon It (1932) 18 A. B. A. J. 433, 438; Yntema, The Jurisdic\u0002tiofi of the Federal Courts in Controversies Between Citizens of\nDifferent States (1933) 19 A. B. A. J. 71, 74-75; Beutel, Common"
+        },
+        {
+          "page": 15,
+          "locator": "PDF p. 15 (indexed excerpt)",
+          "opinionPart": "majority",
+          "text": "Opinion of the Court. 304 U. S.\nstitutionality of the course pursued has now been made\nclear and compels us to do so.\nThird. Except in matters governed by the Federal Con\u0002stitution or by Acts of Congress, the law to be applied in\nany case is the law of the State. And whether the law of\nthe State shall be declared by its Legislature in a statute\nor by its highest court in a decision is not a matter of fed\u0002eral concern. There is no federal general common law.\nCongress has no power to declare substantive rules of com\u0002mon law applicable in a State whether they be local in\ntheir nature or \"general,\" be they commercial law or a\npart of the law of torts. And no clause-in the Constitu\u0002tion purports to confer such a power upon the federal\ncourts. As stated by Mr. Justice Field when protesting\nin Baltimore & Ohio R. Co. v. Baugh, 149 U.'S. 368, 401,\nagainst ignoring the Ohio common law of fellow servant\nliability:\n\"I am aware that what has been termed the general law\nof the country-which is often little less than what the\njudge advancing the doctrine thinks at the time should\nbe the general law on a particular subject--has been often\nadvanced in judicial opinions of this court to control a\n* conflicting law of a State. I admit that learned judges\nhave fallen into the habit f -repeating this doctrine as a\nconvenient mode of brushing aside the law of a State in\nconflict with their views. And I confess that, movedi and\ngoverned by the authority of the great names of those\njudges, I have, myself, in many instances, unhesitatingly\nand confidently, but I think now-.erroneously, repeated\nthe same doctrine. But, notwithstanding the great names\nwhich may be cited in favor of the doctrine, and notwith\u0002standing the frequency with which the doctrine has been\nreiterated, there stands, as a perpetual protest against its\nrepetition, the Constitution of the United States, which\nrecognizes and preserves the autonomy and independence"
+        },
+        {
+          "page": 16,
+          "locator": "PDF p. 16 (indexed excerpt)",
+          "opinionPart": "majority",
+          "text": "64 Opinion of the Court:\npendence in their judicial departments. Supervision over\neither the legislative or the judicial action of the States\nis in no case permissible except as to matters by the Con\u0002stitution specifically authorized or delegated to the United\nStates. Any interference with either, except as thus per\u0002mitted, is an invasion of the authority of the State and,\nto that extent, a denial of its independence.\"\nThe fallacy underlying the rule declared in Swift v.\nTyson is made clear by Mr. Justice Holmes.2\n\" The doc\u0002trine rests upon the assumption that there is \"a tran\u0002scendental body of law outside of any particular State but\nobligatory within it unless and until changed by statute,\"\nthat federal courts have the power to use their judgment\nas to what the' rules of common law are; and that in the\nfederal courts \"the parties are entitled to an independent\njudgment on matters of general law\":\n\"but law in the sense in which courts speak of it today\ndoes not exist without some definite authority behind it.\nThe common law so far as it. is enforced in a State,\nwhether called common law or not, is not the common\nlaw generally but the law of that State existing by the\nauthority of that State without regard to what it may\n.have been in England or anywhere else....\n\"the authority and only authority is the State, and if that\nbe so, the voice adopted by the State as its own [whether\nit be of its Legislature or of its Supreme Court] should\nutter the last word.\"\nThus the doctrine of Swift v. Tyson is, as Mr. Justice\nHolmes said, \"an unconstitutional assumption of powers\nby courts of the United States which no lapse of time or\nrespectable array of opinion should make us hesitate to\ncorrect.\" In disapproving that doctrine we do not hold\n23Kuhn v. Fairmont Coal Co., 215 U. S. 349, 370-372; Black &\nWhite Taxicab Co. v. Brown & Yellow Taxicab Co., 276 U. S. 518,"
+        }
+      ],
+      "topics": [
+        "diversity jurisdiction",
+        "state substantive law",
+        "federal court"
+      ],
+      "notes": "Federal diversity/state-law framework; original accident occurred outside Louisiana. Historical OCR must be compared with the original. No automatic binding/applicability determination.",
+      "capturedOn": "2026-11-13",
+      "captureMethod": "official-source-text-via-web",
+      "coverage": "selected official-source text, not comprehensive coverage",
+      "treatmentStatus": "not_checked"
+    },
+    {
+      "id": "us-anderson-1986",
+      "url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep477/usrep477242/usrep477242.pdf",
+      "title": "Anderson v. Liberty Lobby, Inc., 477 U.S. 242 (1986)",
+      "type": "case",
+      "jurisdiction": "federal",
+      "court": "U.S. Supreme Court",
+      "decisionDate": "1986-06-25",
+      "pages": [
+        {
+          "page": 5,
+          "locator": "PDF p. 5 (indexed excerpt)",
+          "opinionPart": "majority",
+          "text": "Opinion of the Court 477 U. S.\nRespondents opposed the motion for summary judgment,\nasserting that there were numerous inaccuracies in the arti\u0002cles and claiming that an issue of actual malice was presented\nby virtue of the fact that in preparing the articles Bermant\nhad relied on several sources that respondents asserted were\npatently unreliable. Generally, respondents charged that\npetitioners had failed adequately to verify their information\nbefore publishing. Respondents also presented evidence\nthat William McGaw, an editor of The Investigator, had told\npetitioner Adkins before publication that the articles were\n\"terrible\" and \"ridiculous.\"\nIn ruling on the motion for summary judgment, the Dis\u0002trict Court first held that respondents were limited-purpose\npublic figures and that New York Times therefore applied.3\nThe District Court then held that Bermant's thorough inves\u0002tigation and research and his reliance on numerous sources\nprecluded a finding of actual malice. Thus, the District\nCourt granted the motion and entered judgment in favor of\npetitioners.\nOn appeal, the Court of Appeals affirmed as to 21 and re\u0002versed as to 9 of the allegedly defamatory statements. Al\u0002though it noted that respondents did not challenge the Dis\u0002trict Court's ruling that they were limited-purpose public\n:In Gertz v. Robert Welch, Inc., 418 U. S. 323, 351 (1974), this Court\nsummarized who will be considered to be a public figure to whom the New\nYork Times standards will apply:\n\"[The public figure] designation may rest on either of two alternative\nbases. In some instances an individual may achieve such pervasive fame\nor notoriety that he becomes a public figure for all purposes and in all con\u0002texts. More commonly, an individual voluntarily injects himself or is\ndrawn into a particular public controversy and thereby becomes a public\nfigure for a limited range of issues. In either case such persons assume\nspecial prominence in the resolution of public questions.\"\nThe District Court found that respondents, as political lobbyists, are\nthe second type of political figure described by the Gertz court-a limited\u0002purpose public figure. See also Waldbaum v. Fairchild Publications,\nInc., 201 U. S. App. D. C. 301, 306, 627 F. 2d 1287, 1292, cert. denied, 449"
+        },
+        {
+          "page": 6,
+          "locator": "PDF p. 6 (indexed excerpt)",
+          "opinionPart": "majority",
+          "text": "242 Opinion of the Court\nfigures and that they were thus required to prove their case\nunder New York Times, the Court of Appeals nevertheless\nheld that for the purposes of summary judgment the require\u0002ment that actual malice be proved by clear and convincing ev\u0002idence, rather than by a preponderance of the evidence, was\nirrelevant: To defeat summary judgment respondents did not\nhave to show that a jury could find actual malice with \"con\u0002vincing clarity.\" The court based this conclusion on a per\u0002ception that to impose the greater evidentiary burden at\nsummary judgment \"would change the threshold summary\njudgment inquiry from a search for a minimum of facts sup\u0002porting the plaintiff's case to an evaluation of the weight of\nthose facts and (it would seem) of the weight of at least the\ndefendant's uncontroverted facts as well.\" 241 U. S. App.\nD. C., at 253, 746 F. 2d, at 1570. The court then held, with\nrespect to nine of the statements, that summary judgment\nhad been improperly granted because \"a jury could reason\u0002ably conclude that the ... allegations were defamatory, false,\nand made with actual malice.\" Id., at 260, 746 F. 2d, at\n1577.\nII\nA\nOur inquiry is whether the Court of Appeals erred in hold\u0002ing that the heightened evidentiary requirements that apply\nto proof of actual malice in this New York Times case need\nnot be considered for the purposes of a motion for summary\njudgment. Rule 56(c) of the Federal Rules of Civil Proce\u0002dure provides that summary judgment \"shall be rendered\nforthwith if the pleadings, depositions, answers to interroga\u0002tories, and admissions on file, together with the affidavits, if\nany, show that there is no genuine issue as to any material\nfact and that the moving party is entitled to a judgment as a\nmatter of law.\" By its very terms, this standard provides"
+        },
+        {
+          "page": 7,
+          "locator": "PDF p. 7 (indexed excerpt)",
+          "opinionPart": "majority",
+          "text": "Opinion of the Court 477 U. S.\nported motion for summary judgment; the requirement is\nthat there be no genuine issue of material fact.\nAs to materiality, the substantive law will identify which\nfacts are material. Only disputes over facts that might af\u0002fect the outcome of the suit under the governing law will\nproperly preclude the entry of summary judgment. Factual\ndisputes that are irrelevant or unnecessary will not be\ncounted. See generally 10A C. Wright, A. Miller, & M.\nKane, Federal Practice and Procedure § 2725, pp. 93-95\n(1983). This materiality inquiry is independent of and sepa\u0002rate from the question of the incorporation of the evidentiary\nstandard into the summary judgment determination. That\nis, while the materiality determination rests on the substan\u0002tive law, it is the substantive law's identification of which\nfacts are critical and which facts are irrelevant that governs.\nAny proof or evidentiary requirements imposed by the sub\u0002stantive law are not germane to this inquiry, since materi\u0002ality is only a criterion for categorizing factual disputes in\ntheir relation to the legal elements of the claim and not a cri\u0002terion for evaluating the evidentiary underpinnings of those\ndisputes.\nMore important for present purposes, summary judgment\nwill not lie if the dispute about a material fact is \"genuine,\"\nthat is, if the evidence is such that a reasonable jury could\nreturn a verdict for the nonmoving party. In First National\nBank of Arizona v. Cities Service Co., 391 U. S. 253 (1968),\nwe affirmed a grant of summary judgment for an antitrust\ndefendant where the issue was whether there was a genuine\nfactual dispute as to the existence of a conspiracy. We noted\nRule 56(e)'s provision that a party opposing a properly sup\u0002ported motion for summary judgment \"'may not rest upon\nthe mere allegations or denials of his pleading, but ... must\nset forth specific facts showing that there is a genuine issue\nfor trial.\"' We observed further that\n\"[i]t is true that the issue of material fact required by"
+        },
+        {
+          "page": 8,
+          "locator": "PDF p. 8 (indexed excerpt)",
+          "opinionPart": "majority",
+          "text": "242 Opinion of the Court\ntrial is not required to be resolved conclusively in favor\nof the party asserting its existence; rather, all that is re\u0002quired is that sufficient evidence supporting the claimed\nfactual dispute be shown to require a jury or judge to re\u0002solve the parties' differing versions of the truth at trial.\"\n391 U. S., at 288-289.\nWe went on to hold that, in the face of the defendant's prop\u0002erly supported motion for summary judgment, the plaintiff\ncould not rest on his allegations of a conspiracy to get to a\njury without \"any significant probative evidence tending to\nsupport the complaint.\" Id., at 290.\nAgain, in Adickes v. S. H. Kress & Co., 398 U. S. 144\n(1970), the Court emphasized that the availability of sum\u0002mary judgment turned on whether a proper jury question\nwas presented. There, one of the issues was whether there\nwas a conspiracy between private persons and law enforce\u0002ment officers. The District Court granted summary judg\u0002ment for the defendants, stating that there was no evidence\nfrom which reasonably minded jurors might draw an infer\u0002ence of conspiracy. We reversed, pointing out that the mov\u0002ing parties' submissions had not foreclosed the possibility of\nthe existence of certain facts from which \"it would be open to\na jury .. .to infer from the circumstances\" that there had\nbeen a meeting of the minds. Id., at 158-159.\nOur prior decisions may not have uniformly recited the\nsame language in describing genuine factual issues under\nRule 56, but it is clear enough from our recent cases that at\nthe summary judgment stage the judge's function is not him\u0002self to weigh the evidence and determine the truth of the\nmatter but to determine whether there is a genuine issue for\ntrial. As Adickes, supra, and Cities Service, supra, indi\u0002cate, there is no issue for trial unless there is sufficient evi\u0002dence favoring the nonmoving party for a jury to return a\nverdict for that party. Cities Service, supra, at 288-289. If\nthe evidence is merely colorable, Dombrowski v. Eastland,"
+        },
+        {
+          "page": 9,
+          "locator": "PDF p. 9 (indexed excerpt)",
+          "opinionPart": "majority",
+          "text": "Opinion of the Court 477 U. S.\nbative, Cities Service, supra, at 290, summary judgment may\nbe granted.\nThat this is the proper focus of the inquiry is strongly sug\u0002gested by the Rule itself. Rule 56(e) provides that, when a\nproperly supported motion for summary judgment is made,4\nthe adverse party \"must set forth specific facts showing that\nthere is a genuine issue for trial.\"5 And, as we noted above,\nRule 56(c) provides that the trial judge shall then grant sum\u0002mary judgment if there is no genuine issue as to any material\nfact and if the moving party is entitled to judgment as a mat\u0002ter of law. There is no requirement that the trial judge\nmake findings of fact.6 The inquiry performed is the thresh\u0002old inquiry of determining whether there is the need for a\ntrial-whether, in other words, there are any genuine factual\nissues that properly can be resolved only by a finder of fact\nbecause they may reasonably be resolved in favor of either\nparty.\nPetitioners suggest, and we agree, that this standard mir\u0002rors the standard for a directed verdict under Federal Rule\nof Civil Procedure 50(a), which is that the trial judge must\ndirect a verdict if, under the governing law, there can be but\none reasonable conclusion as to the verdict. Brady v. South\u0002ern R. Co., 320 U. S. 476, 479-480 (1943). If reasonable\nminds could differ as to the import of the evidence, how-\n' Our analysis here does not address the question of the initial burden\nof production of evidence placed by Rule 56 on the party moving for sum\u0002mary judgment. See Celotex Corp. v. Catrett, post, p. 317. Respondents\nhave not raised this issue here, and for the purposes of our discussion we\nassume that the moving party has met initially the requisite evidentiary\nburden.\n'This requirement in turn is qualified by Rule 56(f)'s provision that\nsummary judgment be refused where the nonmoving party has not had the\nopportunity to discover information that is essential to his opposition. In\nour analysis here, we assume that both parties have had ample opportunity\nfor discovery.\nI In many cases, however, findings are extremely helpful to a reviewing"
+        },
+        {
+          "page": 10,
+          "locator": "PDF p. 10 (indexed excerpt)",
+          "opinionPart": "majority",
+          "text": "242 Opinion of the Court\never, a verdict should not be directed. Wilkerson v. McCar\u0002thy, 336 U. S. 53, 62 (1949). As the Court long ago said in\nImprovement Co. v. Munson, 14 Wall. 442, 448 (1872), and\nhas several times repeated:\n\"Nor are judges any longer required to submit a ques\u0002tion to a jury merely because some evidence has been in\u0002troduced by the party having the burden of proof, unless\nthe evidence be of such a character that it would warrant\nthe jury in finding a verdict in favor of that party. For\u0002merly it was held that if there was what is called a scin\u0002tilla of evidence in support of a case the judge was bound\nto leave it to the jury, but recent decisions of high au\u0002thority have established a more reasonable rule, that in\nevery case, before the evidence is left to the jury, there\nis a preliminary question for the judge, not whether\nthere is literally no evidence, but whether there is any\nupon which a jury could properly proceed to find a ver\u0002dict for the party producing it, upon whom the onus of\nproof is imposed.\" (Footnotes omitted.)\nSee also Pleasants v. Fant, 22 Wall. 116, 120-121 (1875);\nCoughran v. Bigelow, 164 U. S. 301, 307 (1896); Pennsylva\u0002nia R. Co. v. Chamberlain, 288 U. S. 333, 343 (1933).\nThe Court has said that summary judgment should be\ngranted where the evidence is such that it \"would require a\ndirected verdict for the moving party.\" Sartor v. Arkansas\nGas Corp., 321 U. S. 620, 624 (1944). And we have noted\nthat the \"genuine issue\" summary judgment standard is\n\"very close\" to the \"reasonable jury\" directed verdict stand\u0002ard: \"The primary difference between the two motions is pro\u0002cedural; summary judgment motions are usually made before\ntrial and decided on documentary evidence, while directed\nverdict motions are made at trial and decided on the evidence\nthat has been admitted.\" Bill Johnson's Restaurants, Inc.\nv. NLRB, 461 U. S. 731, 745, n. 11 (1983). In essence,"
+        }
+      ],
+      "topics": [
+        "summary judgment",
+        "genuine issue",
+        "evidence",
+        "federal procedure"
+      ],
+      "notes": "Federal summary-judgment discussion in a defamation case; do not import its actual-malice burden into a Louisiana negligence claim. Only majority excerpts are indexed.",
+      "capturedOn": "2026-11-13",
+      "captureMethod": "official-source-text-via-web",
+      "coverage": "selected official-source text, not comprehensive coverage",
+      "treatmentStatus": "not_checked"
+    },
+    {
+      "id": "la-act15-2025",
+      "url": "https://legis.la.gov/legis/ViewDocument.aspx?d=1419039",
+      "title": "2025 La. Acts No. 15 — Comparative fault amendment",
+      "type": "act",
+      "jurisdiction": "louisiana",
+      "court": null,
+      "effectiveFrom": "2026-01-01",
+      "dateBasis": "Section 2 of enacted Act 15",
+      "pages": [
+        {
+          "page": 2,
+          "locator": "PDF p. 2 (indexed excerpt)",
+          "opinionPart": "enacted amendment excerpt",
+          "text": "1 (2) If a person suffers injury, death, or loss partly as the result of his own\n2 negligence and partly as a result of the fault of another person or persons, then the\n3 following shall apply:\n4 (a) If the degree or percentage of negligence attributable to the person\n5 suffering injury, death, or loss is equal to or greater than fifty-one percent, then the\n6 person suffering injury, death, or loss shall not be entitled to recover damages.\n7 (b) If the degree or percentage of negligence attributable to the person\n8 suffering injury, death, or loss is less than fifty-one percent, then the amount of\n9 damages recoverable shall be reduced in proportion to the degree or percentage of\n10 negligence attributable to the person suffering the injury, death, or loss.\n11 * * *\n12 D. In cases where the issue of comparative fault is submitted to the jury, the\n13 jury shall be instructed on the effect of this Article.\n14 Section 2. This Act shall become effective on January 1, 2026.\nSPEAKER OF THE HOUSE OF REPRESENTATIVES\nPRESIDENT OF THE SENATE\nGOVERNOR OF THE STATE OF LOUISIANA\nAPPROVED:\nPage 2 of 2\nCODING: Words in struck through type are deletions from existing law; words underscored\nare additions."
+        }
+      ],
+      "topics": [
+        "comparative fault",
+        "fifty-one percent",
+        "2026 amendment"
+      ],
+      "notes": "Only PDF page 2 is indexed to avoid flattening strikeouts on page 1. Review the complete enacted markup and retroactivity before relying on it.",
+      "capturedOn": "2026-11-13",
+      "captureMethod": "official-source-text-via-web",
+      "coverage": "selected official-source text, not comprehensive coverage",
+      "treatmentStatus": "not_checked"
+    }
+  ]
+}
